@@ -1,0 +1,9 @@
+{
+  "name": "queue-garden",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local-first event queue simulation studio",
+  "scripts": {
+    "test": "node --test tests/core.test.cjs"
+  }
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <meta name="description" content="Simulate event queues, compare staffing plans, and make waiting shorter.">
+  <title>Queue Garden — Event queue simulator</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="core.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#simulator" aria-label="Queue Garden home">
+        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M9 12h13a6 6 0 0 1 0 12H15a5 5 0 0 0 0 10h15" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="9" cy="12" r="4" fill="currentColor"/><circle cx="30" cy="34" r="4" fill="currentColor"/><circle cx="30" cy="7" r="3" fill="#f2c46d"/></svg></span>
+        <span>Queue Garden<small>EVENT OPERATIONS LAB</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <button data-view="simulator" class="nav active">Simulator</button>
+        <button data-view="scenarios" class="nav">Scenarios</button>
+        <button data-view="guide" class="nav">Guide</button>
+      </nav>
+      <div class="local"><span></span>Local workspace</div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer><span>QUEUE GARDEN <b>✳</b> EVENT OPERATIONS LAB</span><span>Built for better event planning.</span></footer>
+  <dialog id="dialog"><div id="dialog-content"></div></dialog>
+  <input id="import-file" type="file" accept=".json,application/json" hidden>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
